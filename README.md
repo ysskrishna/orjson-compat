@@ -77,7 +77,7 @@ After this, `import orjson` anywhere in the process (your code or a dependency's
 What `install()` does and does not do:
 
 - It only sets `sys.modules["orjson"]`. It does not download, patch files or touch `site-packages`.
-- If the real orjson was already imported it returns `False` and changes nothing; `install(force=True)` swaps the entry, but modules that already ran `import orjson` keep the native module. Call it first thing in your entry point.
+- If the real orjson is already in `sys.modules` it returns `False` and changes nothing; `install(force=True)` swaps the entry, but modules that already ran `import orjson` keep the native module. Call it first thing in your entry point.
 - `orjson.__version__` becomes this package's version, and `importlib.metadata.version("orjson")` still reports whatever is installed (or fails if nothing is). Libraries that gate on those may behave differently.
 - It is process-wide. Test the dependencies that use orjson (for example your web framework's JSON response class) after installing it.
 

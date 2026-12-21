@@ -19,7 +19,7 @@ SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "__pycache__", ".tox", ".n
 IMPORT_RE = re.compile(r"^(\s*)import\s+orjson(\s*(?:#.*)?)$", re.M)
 IMPORT_AS_RE = re.compile(r"^(\s*)import\s+orjson\s+as\s+(\w+)(\s*(?:#.*)?)$", re.M)
 FROM_RE = re.compile(r"^(\s*)from\s+orjson\s+import\b", re.M)
-# Candidate lines; _imports_orjson() then checks the imported module names (not the "as" alias,
+# Candidate lines; _imports_orjson() then checks the module names (not the "as" alias,
 # so "import orjson_compat as orjson" is not reported again after --fix).
 ANY_IMPORT_RE = re.compile(r"^\s*(?:import\s+[^\n]*\borjson\b[^\n]*|from\s+orjson(?:\.\w+)?\s+import\b[^\n]*)", re.M)
 

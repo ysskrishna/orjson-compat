@@ -23,8 +23,8 @@ the README; do not silently "fix" a difference that orjson itself has.
   `json.loads` with custom int, float and constant parsers, then rejects
   nesting over 1024 and unpaired surrogate escapes.
 - `install()` only assigns `sys.modules["orjson"]`. It does not download
-  anything or edit site-packages. If a real orjson is already imported it
-  returns `False` unless `force=True`.
+  anything or edit site-packages. If a real orjson is already in
+  `sys.modules` it returns `False` unless `force=True`.
 - `src/orjson_compat/audit.py` is the `orjson-compat` console script and
   `python -m orjson_compat`. `scan` reports imports, `OPT_*` names,
   dependency lines and lockfiles. `--fix` rewrites import lines in `.py`

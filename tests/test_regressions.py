@@ -166,7 +166,7 @@ def clean_orjson_slot():
         sys.modules["orjson"] = saved
 
 
-def test_install_is_idempotent_and_respects_an_imported_orjson(clean_orjson_slot):
+def test_install_is_idempotent_and_respects_a_loaded_orjson(clean_orjson_slot):
     assert oc.install() is True
     assert oc.install() is True
     import orjson  # noqa: F401

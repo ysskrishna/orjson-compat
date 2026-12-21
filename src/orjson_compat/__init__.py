@@ -451,14 +451,14 @@ def _has_surrogate(o) -> bool:
 def install(force: bool = False) -> bool:
     """Make later `import orjson` statements (yours and your dependencies') get this module.
 
-    Returns True if installed. Does nothing if orjson is already imported, unless force=True.
+    Returns True if installed. Does nothing if orjson is already in sys.modules, unless force=True.
     """
     me = sys.modules[__name__]
     current = sys.modules.get("orjson")
     if current is me:
         return True
     if current is not None and not force:
-        # The native orjson is already imported; modules holding it keep it either way.
+        # The native orjson is already in sys.modules; modules holding it keep it either way.
         return False
     sys.modules["orjson"] = me
     return True
