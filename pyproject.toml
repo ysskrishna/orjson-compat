@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orjson-compat"
+version = "0.1.0"
+description = "The orjson API in pure Python on the standard library json module: a byte-compatible, memory-safe way off orjson, plus an audit/fix CLI."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "ysskrishna" }]
+maintainers = [{ name = "ysskrishna" }]
+keywords = ["orjson", "json", "security", "migration", "meteorjson", "drop-in", "pure-python"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: Implementation :: CPython",
+  "Operating System :: OS Independent",
+  "Topic :: Security",
+  "Development Status :: 3 - Alpha",
+]
+
+[project.urls]
+Homepage = "https://github.com/ysskrishna/orjson-compat"
+Issues = "https://github.com/ysskrishna/orjson-compat/issues"
+Changelog = "https://github.com/ysskrishna/orjson-compat/blob/main/CHANGELOG.md"
+
+[project.scripts]
+orjson-compat = "orjson_compat.audit:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = ["error"]

@@ -1,0 +1,29 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.10", "3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install test dependencies
+        # orjson 3.13.0 (the differential reference) has no Python 3.9 build; tests skip it there.
+        run: |
+          python -m pip install pytest numpy
+          if python -c "import sys; sys.exit(sys.version_info < (3, 10))"; then python -m pip install "orjson==3.13.0"; fi
+      - run: python -W error -m pytest -q
+        env:
+          PYTHONPATH: src
