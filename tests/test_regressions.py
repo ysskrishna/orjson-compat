@@ -1,5 +1,5 @@
-"""Regression tests for the 15 Dec 2026 review. Expected bytes were taken from orjson 3.13.0
-and are hard-coded, so these run without orjson installed."""
+"""Regression tests for byte-level differences against orjson 3.13.0.
+Expected bytes are hard-coded, so these run without orjson installed."""
 import datetime as dt
 import json
 import os
