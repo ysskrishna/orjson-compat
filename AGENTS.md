@@ -66,5 +66,5 @@ wheel, and publishes to PyPI through the `pypi` GitHub environment with a
 trusted publisher. Do not tag or publish from a branch push. Do not retag a
 release to repair it.
 
-Vulnerability reports go to GitHub private reporting for this repository.
+Vulnerability reports go through GitHub advisory reporting for this repository.
 See `SECURITY.md`.
