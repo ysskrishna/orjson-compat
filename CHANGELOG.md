@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Add Context7 and DeepWiki documentation badges to the README.
 - Link to the published PyPI package from the README.
 
 ## [1.0.0] - 2026-12-21
