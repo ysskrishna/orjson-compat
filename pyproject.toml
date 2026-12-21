@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "orjson-compat"
-version = "1.0.0"
+version = "1.0.1"
 description = "The orjson API in pure Python on the standard library json module: a byte-compatible, memory-safe way off orjson, plus an audit/fix CLI."
 readme = "README.md"
 license = "MIT"
