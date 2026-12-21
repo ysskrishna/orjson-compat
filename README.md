@@ -35,15 +35,13 @@ Tested byte for byte against orjson 3.13.0 on 4,000 random documents across 11 o
 
 ## Installation
 
-Python 3.9 or newer. No runtime dependencies. From a clone of this repository:
+Python 3.9 or newer. No runtime dependencies.
 
 ```bash
-git clone https://github.com/ysskrishna/orjson-compat.git
-cd orjson-compat
-python -m pip install .
+pip install orjson-compat
 ```
 
-Remove `orjson` from your own dependency list too. This package is not published to a package index.
+Remove `orjson` from your own dependency list too.
 
 ## Usage
 
@@ -94,6 +92,14 @@ It is slower than orjson, and `dumps` is slower than the standard library too, b
 - Error message texts are close to orjson's but not identical.
 
 ## Development
+
+From a clone of this repository:
+
+```bash
+git clone https://github.com/ysskrishna/orjson-compat.git
+cd orjson-compat
+python -m pip install .
+```
 
 ```bash
 python -m pip install pytest numpy
