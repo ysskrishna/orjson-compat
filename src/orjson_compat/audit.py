@@ -131,9 +131,13 @@ def fix_text(text: str) -> str:
 
 
 def main(argv: Optional[List[str]] = None) -> int:
+    from . import __version__
+
     ap = argparse.ArgumentParser(prog="orjson-compat", description="Find orjson in a project and move it to orjson_compat.")
+    ap.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = ap.add_subparsers(dest="cmd", required=True)
     a = sub.add_parser("audit", help="list orjson imports, options, dependency lines and lockfile entries")
+    a.add_argument("--version", action="version", version=f"orjson-compat {__version__}")
     a.add_argument("paths", nargs="*", default=["."])
     a.add_argument("--fix", action="store_true", help="rewrite 'import orjson' and 'from orjson import' in .py files")
     a.add_argument("--json", action="store_true")
