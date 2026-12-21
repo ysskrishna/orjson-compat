@@ -1,0 +1,5 @@
+prune tests
+include README.md
+include LICENSE
+include CHANGELOG.md
+include src/orjson_compat/py.typed
