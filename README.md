@@ -1,6 +1,8 @@
 # Orjson Compat
 
 [![CI](https://github.com/ysskrishna/orjson-compat/actions/workflows/ci.yml/badge.svg)](https://github.com/ysskrishna/orjson-compat/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/orjson-compat)](https://pypi.org/project/orjson-compat/)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/orjson-compat?period=total&units=INTERNATIONAL_SYSTEM&left_color=GREY&right_color=BLUE&left_text=downloads)](https://pepy.tech/projects/orjson-compat)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/ysskrishna/orjson-compat/blob/main/LICENSE)
 [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
@@ -113,6 +115,7 @@ CI runs that command on Python 3.9, 3.10, 3.11, 3.12, 3.13 and 3.14. The differe
 ## Project links
 
 - [Source code](https://github.com/ysskrishna/orjson-compat)
+- [PyPI package](https://pypi.org/project/orjson-compat/)
 - [Issue tracker](https://github.com/ysskrishna/orjson-compat/issues)
 - [Changelog](CHANGELOG.md)
 
